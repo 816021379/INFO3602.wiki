@@ -13,6 +13,10 @@ The Goals of the website are: to educate the public on the topic of the COVID-19
 
 
 Content Structure
+
+
+
+
 ![image](https://github.com/816021379/INFO3602/assets/64361318/9803e537-3619-4cbd-8429-82e2099c7b26)
 
 
